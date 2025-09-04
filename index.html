@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HealthTrack – Patient Wellness Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <div class="dashboard">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h2 class="logo">HealthTrack</h2>
+      <nav>
+        <ul>
+          <li><a href="#"><i class="fas fa-chart-line"></i> Overview</a></li>
+          <li><a href="#"><i class="fas fa-calendar-check"></i> Appointments</a></li>
+          <li><a href="#"><i class="fas fa-pills"></i> Prescriptions</a></li>
+          <li><a href="#"><i class="fas fa-file-medical-alt"></i> Reports</a></li>
+          <li><a href="#"><i class="fas fa-cog"></i> Settings</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <div class="main">
+      <!-- Header -->
+      <header class="header">
+        <div class="patient-info">
+          <img src="https://via.placeholder.com/40" alt="Patient profile picture" class="profile-pic">
+          <span class="patient-name">John Doe</span>
+        </div>
+        <div class="notifications">
+          <i class="fas fa-bell"></i>
+        </div>
+      </header>
+
+      <!-- Health Metrics -->
+      <section class="metrics" id="main">
+        <div class="card">
+          <i class="fas fa-heartbeat icon"></i>
+          <h3>Heart Rate</h3>
+          <p>78 bpm</p>
+        </div>
+        <div class="card">
+          <i class="fas fa-stethoscope icon"></i>
+          <h3>Blood Pressure</h3>
+          <p>120/80 mmHg</p>
+        </div>
+        <div class="card">
+          <i class="fas fa-lungs icon"></i>
+          <h3>Oxygen Level</h3>
+          <p>98%</p>
+        </div>
+        <div class="card">
+          <i class="fas fa-weight icon"></i>
+          <h3>BMI</h3>
+          <p>22.5</p>
+        </div>
+      </section>
+
+      <!-- Appointments -->
+      <section class="appointments">
+        <h2>Appointments</h2>
+        <table>
+          <caption>Upcoming and Past Appointments</caption>
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Time</th>
+              <th>Doctor</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>05 Sep 2025</td>
+              <td>10:00 AM</td>
+              <td>Dr. Smith</td>
+              <td>Upcoming</td>
+            </tr>
+            <tr>
+              <td>25 Aug 2025</td>
+              <td>02:00 PM</td>
+              <td>Dr. Allen</td>
+              <td>Completed</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Prescriptions -->
+      <section class="prescriptions">
+        <h2>Prescriptions</h2>
+        <ul>
+          <li>Paracetamol – 500mg, Dr. Smith, 5 days</li>
+          <li>Amoxicillin – 250mg, Dr. Allen, 7 days</li>
+        </ul>
+      </section>
+
+      <!-- Patient Profile -->
+      <section class="profile">
+        <h2>Patient Profile</h2>
+        <ul>
+          <li><strong>Name:</strong> John Doe</li>
+          <li><strong>Age:</strong> 30</li>
+          <li><strong>Gender:</strong> Male</li>
+          <li><strong>Email:</strong> john.doe@example.com</li>
+          <li><strong>Phone:</strong> +91 9876543210</li>
+          <li><strong>Doctor Assigned:</strong> Dr. Smith</li>
+        </ul>
+      </section>
+    </div>
+  </div>
+</body>
+</html>
